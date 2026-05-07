@@ -1,0 +1,34 @@
+# Dataset — proprietary hospital data, not committed
+*.xlsx
+*.xls
+
+# Generated CSVs — recreated by running the scripts
+outputs/medical_inventory_cleaned.csv
+outputs/weekly_inventory.csv
+
+# Keep MAPE results and deployment screenshot
+!outputs/MAPE_Values.csv
+!outputs/deployment_screenshot.png
+
+# Trained models — too large, regenerate by running 03_model_building.py
+outputs/*.pkl
+
+# Auto EDA reports
+outputs/*.html
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/

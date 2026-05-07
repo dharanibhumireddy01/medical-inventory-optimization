@@ -1,0 +1,14 @@
+Model,MAPE
+Linear model,13.56
+Exponential model,13.76
+Moving Average,11.10
+Simple Exponential,13.85
+Holts Winter,17.77
+ARIMA,11.45
+SARIMA,13.64
+SARIMAX,5.84
+FTS,10.32
+GRU,12.54
+LSTM,12.87
+RNN,11.05
+VAR,17.92
